@@ -22,7 +22,7 @@ The viewport keybinds, each capturable by clicking the row and pressing the new 
 
 - **Editor theme** — eight palettes: Crimson (the default), Kalista, Violet, Midnight, Forest, Amber, Rose and Slate. A palette card applies as you click it.
 - **Accent colour** — a colour of your own on top of any palette, or **Palette default** to hand it back.
-- **Background picture** — a picture behind the whole editor, in every window: `.png`, `.jpg`, `.bmp`, `.webp`, or the first frame of a `.gif`. Set its **opacity**, a **glass** slider that lets the panels over it show it through, and **fill / fit / stretch / tile**. **Clear** removes it. Popups and menus stay opaque so they remain readable over the 3D view.
+- **Background picture** — a picture behind the whole editor, in every window: `.png`, `.jpg`, `.bmp`, `.webp`, or an animated `.gif`, which plays in every window (decoded once, shared). Set its **opacity**, a **glass** slider that lets the panels over it show it through, and **fill / fit / stretch / tile**. **Clear** removes it. Popups and menus stay opaque so they remain readable over the 3D view.
 
 ## Preview
 

@@ -15,7 +15,7 @@ The installer's options page has one question that matters: **Install new releas
 
 ## Updates
 
-ReyEngine checks GitHub for a newer release when it starts (and on **Help ▸ Check for Updates…**). When one exists, a dialog shows the release's own notes under *What changed* and offers **Update now**, **Later** or the **Download page**. Three modes are available under **Preferences ▸ General ▸ Updates**:
+ReyEngine checks GitHub for a newer release when it starts (and on **Help ▸ Check for Updates…**). When one exists, a dialog shows the release's own notes under *What changed* and offers **Update now**, **Later** or the **Download page**. After the update, **Help ▸ What's New…** lists what arrived. Three modes are available under **Preferences ▸ General ▸ Updates**:
 
 - **Ask me** — show the changelog, you decide. The default.
 - **Install automatically** — download, install and restart without asking.

@@ -30,4 +30,4 @@ Your installed game is treated as **read-only reference material**. ReyEngine ne
 
 ## New in this release
 
-After an update, the menu entries whose capability changed carry a subtle glow until you have opened them once. The full list of changes per release is on the [Releases page](https://github.com/TheKillerey/ReyEngine/releases); the app shows the same notes when it offers an update.
+After an update, the menu entries whose capability changed carry a subtle glow. **Help ▸ What's New…** lists every feature by release, marks the ones this install has not acknowledged, and its *Got it* puts the glow out. The full notes of every release are on the [Releases page](https://github.com/TheKillerey/ReyEngine/releases); the app shows the same notes when it offers an update.
