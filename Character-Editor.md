@@ -1,6 +1,6 @@
 # Character Editor
 
-**Tools ▸ Character Editor…** opens champions straight from the installed game: pick a champion, one of its characters and a skin, and get a window that previews the model on Riot's own shaders and edits its materials, with its skeleton, animations, spells and effects attached.
+**Tools ▸ Character Editor…** opens champions straight from the installed game: pick a champion, one of its characters and a skin, and get a window that previews the model on Riot's own shaders and edits its materials, with its skeleton, animations, spells and effects attached. Use it to check a skin edit, recolor, or chroma looks right before it ships, or to see exactly what effects and clips a champion's skin carries.
 
 ## Picking a character
 
@@ -15,13 +15,21 @@ The preview window is organised in sections:
 - **State** — a champion's materials often do not draw what their values say: they are driven at runtime by whether the champion is dead, buffed or playing a particular animation. The state switch offers exactly the conditions the skin's own data defines, with a slider that walks the transition. **Alive** returns to the resting look.
 - **Animations** — every clip the skin's animation graph names, with play / pause and replay.
 - **Actions** — what the character does, built from the champion's own record: Q / W / E / R in the order the game lists them, move, recall and the basic attack, each with the clip, missile, windup frame and hit the record actually names. **Drive the character** aims casts at the cursor by their targeting kind, gates them by cooldown, walks into range first, and draws the cast-range ring on the ground.
-- **Events / Champion VFX** — the skin's effects, grouped by animation events and full spell composites, playable at the model or at the **target dummy**.
+- **Events / Champion VFX** — the skin's effects, grouped by animation events and full spell composites, playable at the model or at the **target dummy**. Picking one takes the same rig the [particle editor](Particles) has, but reads it from the game: an effect a spell flies is flown at that ability's real speed, and one the skin hangs on a bone is hung on that bone — which this window can do and the particle editor cannot, because only this one has the champion. A cast composite and a clip effect are left alone; both already move on their own.
 - **Voice lines** — the skin's VO, played in place.
-- **Arena / Map backdrop / NVR map / Skybox** — play the character on a map the game ships, on that map's own navigation grid, or in front of a legacy map or a skybox. The arena floor carries the map's own materials and lightmap.
+- **Arena / Map backdrop / NVR map / Skybox** — play the character on a map the game ships, on that map's own navigation grid, or in front of a legacy map or a skybox. The arena floor carries the map's own materials and lightmap. Dominion and Twisted Treeline are both available and draw on either renderer, including under Direct3D 11 (four-way ground blend, height blend, vertex light and the level's own torches, cutouts and blends).
 
 ## Materials
 
-The material editor is the same one the map side uses — see [Materials](Materials) — with the runtime states above. A submesh with no material of its own inherits the skin's default material block, as the game does.
+The material editor is the same one the map side uses — see [Materials](Materials) — with the runtime states above. A submesh with no material of its own inherits the skin's default material block — its diffuse, self-illumination, fresnel, reflection, gloss, emissive, brush alpha, cast-shadows and skin-scale settings are all listed and editable, and any of the 43 fields the schema declares can be added at the value the game already assumes. A submesh can also be given a material of its own, starting from the texture it already draws with so nothing changes appearance; from there its shader, samplers and parameters are ordinary edits.
+
+## Turning an old character into a placeable prop
+
+**Tools ▸ Import character folder…** (the Character Creator) reads an old character folder of any age — mesh, skeleton, animations, texture — brings outdated files to the format the game writes today (skins to 4.1, the pre-2015 rig to the current one, animations to version 5), writes the three `.bin` files a placed character needs in the shape Riot's own scenery props use, and places the result on the open map at the gizmo. A mesh whose bones the skeleton lacks is refused rather than placed broken; an animation that moves none of the skeleton's joints is left out and reported.
+
+**Tools ▸ Add prop to map…** does the placing step alone: it lists every character the open map's package already carries — camps, turrets, anything imported — and places one as scenery with the idle it should play.
+
+Both windows offer **Client-side prop** (ticked by default), which places the prop the way Riot places its own decorations (a `MapAnimatedProp`, drawn by the game client) rather than as a gameplay character placement. Character placements are spawned by the game's server, which a mod cannot reach, so a prop placed the old way never actually appeared in game; a client-side prop does. Both windows also offer **Appear after N s**, which keeps the prop hidden until the match clock reaches that time — useful for anything that should show up mid-game rather than at spawn. See [Maps and Viewport](Maps-and-Viewport) for editing a prop once it is placed.
 
 ## Mobs and props on a map
 

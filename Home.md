@@ -1,28 +1,62 @@
-# ReyEngine
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/reyengine-logo-wide-on-dark.png" />
+    <source media="(prefers-color-scheme: light)" srcset="images/reyengine-logo-wide-on-light.png" />
+    <img src="images/reyengine-logo-wide-on-light.png" width="420" alt="ReyEngine" />
+  </picture>
+</p>
 
-ReyEngine is a desktop editor for League of Legends map and asset mods. It opens the game's own file formats directly — WAD archives, `.bin` property files, mapgeo geometry, textures, particles, audio banks, HUD definitions, champion skins — and saves changes as surgical edits, so everything the game shipped and you did not touch stays byte-identical.
+# Welcome to the ReyEngine wiki
 
-Download the latest release from the [Releases page](https://github.com/TheKillerey/ReyEngine/releases). Since v0.4.4 there are two downloads: an `.msi` that installs for the current user with no administrator rights and keeps itself up to date, and a portable `.zip` that runs from any folder. Both are self-contained; no .NET runtime is needed.
+ReyEngine is a desktop editor for League of Legends mods. It opens the game's own files — maps, champions, particle effects, sounds, the HUD — shows them the way the game draws them, and lets you change them. Your changes live in a project folder and are packed into a mod that a mod loader injects into the game. The installed game itself is never modified.
 
-## Where to start
+## New here? Start with these
+
+1. **[Start Here](Start-Here)** — what you need, how a mod reaches the game, and the words you will keep seeing.
+2. **[Your first project](Tutorial-First-Project)** — install, create a project, make one change, and see it in game.
+3. Pick a first real mod:
+   - [Recolor a map](Tutorial-Recolor-a-Map) — turn Summoner's Rift into a night or winter map.
+   - [Play on a different map skin](Tutorial-Map-Skin-Switch) — force a shipped map skin onto a normal game.
+   - [Place a prop](Tutorial-Place-a-Prop) — put a decoration on a map that really appears in game.
+
+Stuck on a word like *WAD*, *bin* or *override*? The [Glossary](Glossary) explains them in one or two sentences each. Something went wrong? See [Troubleshooting and FAQ](Troubleshooting-and-FAQ).
+
+## Reference: every part of the editor
+
+**Basics**
 
 | Page | What it covers |
 |---|---|
-| [Getting Started](Getting-Started) | Installing, updates, the setup wizard, game folder, hash names |
-| [Projects](Projects) | Creating projects, importing `.fantome` mods, folder layout, exporting, LTK Manager |
-| [Maps and Viewport](Maps-and-Viewport) | The 3D viewport, the two renderers, overlays, the gizmo, face editing, cinematic capture |
+| [Getting Started](Getting-Started) | Installing, updates, the setup wizard, game folder, file names (hashes) |
+| [Projects](Projects) | Creating projects, importing `.fantome` mods, folder layout, exporting, content layers, LTK Manager |
+| [Maps and Viewport](Maps-and-Viewport) | The 3D viewport, the two renderers, overlays, the gizmo, face editing, Cinematic Capture |
+| [Preferences](Preferences) | Themes, a background picture, updates, camera, keybinds, the Blender add-on |
+
+**Editors**
+
+| Page | What it covers |
+|---|---|
 | [Materials](Materials) | The material editor, the Materials window, bulk edits, the second UV set |
-| [Workshop and Add Mesh](Workshop-and-Add-Mesh) | Reusing Riot's materials, particles and meshes, your own shelf, importing geometry |
+| [Workshop and Add Mesh](Workshop-and-Add-Mesh) | Reusing Riot's materials, particles and meshes, your own shelf, importing geometry, props |
 | [Particles](Particles) | The Particle Editor for VFX systems |
 | [Character Editor](Character-Editor) | Champions on Riot's own shaders: materials, animations, spells, the arena |
 | [Audio](Audio) | Editing `.bnk` / `.wpk` audio banks |
 | [HUD Editor](HUD-Editor) | Viewing and inspecting the in-game HUD layout |
 | [Lighting and Baking](Lighting-and-Baking) | Sun, point lights, lightmap and lightgrid baking, Light.dat |
+
+**Advanced**
+
+| Page | What it covers |
+|---|---|
 | [Legacy Maps](Legacy-Maps) | Viewing and porting old NVR / WGEO maps, with their particles, sounds and lights |
 | [Blender Link](Blender-Link) | Editing map geometry in Blender and pushing it back |
-| [Tools and Mod Health](Tools-and-Mod-Health) | Validation, cleanup, patch updates, ritobin editing, the map skin switcher |
-| [Preferences](Preferences) | Themes, a background picture, updates, camera, keybinds, the Blender add-on |
-| [Troubleshooting and FAQ](Troubleshooting-and-FAQ) | Common problems and what they actually mean |
+| [Tools and Mod Health](Tools-and-Mod-Health) | Validation, cleanup, patch updates, ritobin editing, the Map Skin Switcher |
+
+**Showcase**
+
+| Page | What it covers |
+|---|---|
+| [Map Gallery](Map-Gallery) | 28 short recordings of maps and map skins, made in ReyEngine's viewport |
 
 ## The one rule ReyEngine follows
 

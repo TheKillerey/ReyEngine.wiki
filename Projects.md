@@ -1,5 +1,7 @@
 # Projects
 
+A ReyEngine project holds everything one mod needs — the files it overrides, its metadata, and its build output. This page covers what a project looks like on disk and how to get your work out of it, whether that is a `.fantome` file or a workshop mod in LTK Manager (a separate community tool that manages installed mods).
+
 A ReyEngine project is a plain folder on disk. Nothing is hidden in a database — you can browse it in Explorer, and other tools (cslol, LTK Manager, Obsidian and the like) understand the layout.
 
 ## Creating and importing
@@ -41,6 +43,10 @@ Editors in ReyEngine write **overrides**: modified copies stored in the project,
 - **Project ▸ Open Build Folder** jumps to the output.
 
 By default the pack step ships only file types the game actually loads, so editor leftovers do not bloat the package.
+
+## Content layers
+
+**Project ▸ Project Settings…** has a **Content Layers** section for mods that ship an optional part. Name a layer, give it a priority and the description LTK Manager shows beside its on/off switch, then choose which layer each WAD folder ships in. **Project ▸ Send to LTK Manager** then delivers the mod in layers, so a user can switch an optional part off (a particle fix, say) without losing the rest of the mod. Layers apply lowest priority first, and a higher one wins where two touch the same file. A folder no layer claims ships in the base layer, so a project that never touches this sends exactly as it did before. Layers have no effect on a `.fantome` build, which does not support them.
 
 ## Riot patches
 

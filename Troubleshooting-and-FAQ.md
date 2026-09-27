@@ -1,5 +1,7 @@
 # Troubleshooting and FAQ
 
+Answers to the problems people actually hit — installer warnings, missing textures, crashes in game, and where to find logs when something needs reporting. Search this page before opening an issue.
+
 ## Windows warns about the installer
 
 The `.msi` is not code-signed yet, so SmartScreen may show "Windows protected your PC" on first run. *More info ▸ Run anyway* is the expected path until the signing application is through. The installer needs no administrator rights: it installs for the current user only.
@@ -48,6 +50,10 @@ It carried no second UV set (`Texcoord7`), so the client skipped the draw of a l
 ## My mod stopped working after a game patch
 
 **Tools ▸ Mod Health ▸ Patch Update Wizard…** rebases your edits onto the current patch automatically, with backups and a report — or enable automatic rebasing in **Project ▸ Project Settings…** and it happens when the project opens.
+
+## A prop I placed never shows up in game
+
+A character placement (the older form Add prop to map and the Character Creator used to write) is spawned by the game's server, and a mod cannot reach the server — so it never appeared, even though the map listed it and its files were all there. Tick **Client-side prop** when placing (on by default now) so the game client spawns it itself, the way it draws Riot's own decorations. A prop placed before this existed can be converted in place from its inspector: **Convert to client-side prop**. See [Character Editor](Character-Editor).
 
 ## A swapped map skin gave me default turrets
 

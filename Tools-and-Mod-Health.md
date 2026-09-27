@@ -1,5 +1,7 @@
 # Tools and Mod Health
 
+This page covers the checks and utilities under the **Tools** menu that are not tied to one editor window — mod-health checks that catch problems before they reach the game, plus hash/shader/text-bin utilities used across the whole editor.
+
 ## Mod Health
 
 Everything under **Tools ▸ Mod Health** answers one question: *will this mod behave in game?*
@@ -20,6 +22,8 @@ Everything under **Tools ▸ Mod Health** answers one question: *will this mod b
 
 **Tools ▸ Map Skin Switcher…** reroutes the open map to a different map skin safely, keeping gameplay identities and audio intact. It shows the current base skin, the environment to force, and — since v0.4.2 — what that map skin does to **units**: a map skin can force the skins of the turrets, minions and nexus, and the switcher names them per slot. Carrying those unit skins with the swap is an option, off by default: the fields the switcher has always routed describe a *place*, while these describe units the server spawns. The result reports how many slots had theirs replaced and how many were given one; check a slot that shipped without the field in game before shipping a mod with it.
 
+A forced map skin survives the next game patch. Riot adds and removes map skin slots between patches, so the switcher records what you asked for — which map, which environment each slot routes through, whether unit skins came along — in the project file, together with a copy of that environment. The Patch Update Wizard replays the same switch onto the new patch's original (new slots included) rather than diffing byte-for-byte, so a slot Riot only just added is not silently lost. A map bin forced before this existed has its recipe worked out from the bin itself the first time the wizard meets it.
+
 ## Recolor Textures
 
 **Tools ▸ Recolor Textures…** applies hue, saturation and levels over many textures at once, with per-texture records the project remembers.
@@ -28,6 +32,7 @@ Everything under **Tools ▸ Mod Health** answers one question: *will this mod b
 
 - **Sync Hash Tables (Mimir)** — the native `.hashdb` tables. **Sync Hashes (CommunityDragon)** / **Reload Local Hashes** — the text lists. See [Getting Started](Getting-Started).
 - **Sync Meta Classes (LeagueToolkit)** — the class and field names bins are decoded with.
+- All three of the above can also refresh themselves automatically: **Preferences ▸ General ▸ Updates ▸ Keep hash tables and meta classes up to date** (on by default) checks for a newer Mimir release, CommunityDragon list or meta-class database at startup and re-resolves the open project — one request each when nothing changed. See [Preferences](Preferences).
 - **Hash Lookup** — one-off "what is this hash" queries.
 - **Rebuild Wwise Name Index** — real audio event names. See [Audio](Audio).
 

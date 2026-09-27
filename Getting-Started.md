@@ -1,5 +1,7 @@
 # Getting Started
 
+ReyEngine is a desktop editor for League of Legends maps, characters and other assets — you point it at your game install and a project folder, and it edits copies of the game's own files (`.bin`, mapgeo, textures) without ever touching the game itself. This page gets a fresh install running: downloading it, the first-run wizard, and where to open your first project.
+
 ## Install
 
 Every release on the [Releases page](https://github.com/TheKillerey/ReyEngine/releases) ships two files:
