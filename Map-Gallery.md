@@ -37,15 +37,15 @@ The ARAM map and the map skins Riot ships for it.
 
 <table>
   <tr>
-    <td width="50%"><img src="images/gallery/map12_base.webp" alt="Howling Abyss (Map12) - <code>base</code>" /><br/><sub><code>base</code></sub></td>
-    <td width="50%"><img src="images/gallery/map12_bilgewater.webp" alt="Howling Abyss (Map12) - <code>bilgewater</code>" /><br/><sub><code>bilgewater</code></sub></td>
+    <td width="50%"><img src="images/gallery/map12_base.webp" alt="Howling Abyss (Map12) - base" /><br/><sub><code>base</code></sub></td>
+    <td width="50%"><img src="images/gallery/map12_bilgewater.webp" alt="Howling Abyss (Map12) - bilgewater" /><br/><sub><code>bilgewater</code></sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/gallery/map12_bloom.webp" alt="Howling Abyss (Map12) - <code>bloom</code>" /><br/><sub><code>bloom</code></sub></td>
-    <td width="50%"><img src="images/gallery/map12_crepe.webp" alt="Howling Abyss (Map12) - <code>crepe</code>" /><br/><sub><code>crepe</code></sub></td>
+    <td width="50%"><img src="images/gallery/map12_bloom.webp" alt="Howling Abyss (Map12) - bloom" /><br/><sub><code>bloom</code></sub></td>
+    <td width="50%"><img src="images/gallery/map12_crepe.webp" alt="Howling Abyss (Map12) - crepe" /><br/><sub><code>crepe</code></sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/gallery/map12_jade.webp" alt="Howling Abyss (Map12) - <code>jade</code>" /><br/><sub><code>jade</code></sub></td>
+    <td width="50%"><img src="images/gallery/map12_jade.webp" alt="Howling Abyss (Map12) - jade" /><br/><sub><code>jade</code></sub></td>
     <td width="50%"></td>
   </tr>
 </table>
@@ -56,12 +56,12 @@ TFT arenas. The Map Skin Switcher never modifies these; they are shown here as r
 
 <table>
   <tr>
-    <td width="50%"><img src="images/gallery/map22_base_dragon_fire.webp" alt="Teamfight Tactics (Map22) - <code>base_dragon_fire</code>" /><br/><sub><code>base_dragon_fire</code></sub></td>
-    <td width="50%"><img src="images/gallery/map22_cyberpunk.webp" alt="Teamfight Tactics (Map22) - <code>cyberpunk</code>" /><br/><sub><code>cyberpunk</code></sub></td>
+    <td width="50%"><img src="images/gallery/map22_base_dragon_fire.webp" alt="Teamfight Tactics (Map22) - base_dragon_fire" /><br/><sub><code>base_dragon_fire</code></sub></td>
+    <td width="50%"><img src="images/gallery/map22_cyberpunk.webp" alt="Teamfight Tactics (Map22) - cyberpunk" /><br/><sub><code>cyberpunk</code></sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="images/gallery/map22_freljord_wintersclaw.webp" alt="Teamfight Tactics (Map22) - <code>freljord_wintersclaw</code>" /><br/><sub><code>freljord_wintersclaw</code></sub></td>
-    <td width="50%"><img src="images/gallery/map22_magiclibrary.webp" alt="Teamfight Tactics (Map22) - <code>magiclibrary</code>" /><br/><sub><code>magiclibrary</code></sub></td>
+    <td width="50%"><img src="images/gallery/map22_freljord_wintersclaw.webp" alt="Teamfight Tactics (Map22) - freljord_wintersclaw" /><br/><sub><code>freljord_wintersclaw</code></sub></td>
+    <td width="50%"><img src="images/gallery/map22_magiclibrary.webp" alt="Teamfight Tactics (Map22) - magiclibrary" /><br/><sub><code>magiclibrary</code></sub></td>
   </tr>
 </table>
 
