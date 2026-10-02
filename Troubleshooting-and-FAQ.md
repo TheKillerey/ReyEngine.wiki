@@ -12,7 +12,7 @@ The `.msi` is not code-signed yet, so SmartScreen may show "Windows protected yo
 
 ## Some menu entries glow
 
-That is the new-feature marker: after an update, the entries whose capability changed carry a subtle glow. **Help ▸ What's New…** lists them; its *Got it* marks the release as seen and puts every glow out. Nothing is wrong. (In v0.5.0 and earlier the glow goes out the next time the editor starts rather than at once; the next release puts it out immediately.)
+That is the new-feature marker: after an update, the entries whose capability changed carry a subtle glow. **Help ▸ What's New…** lists them; its *Got it* marks the release as seen and puts every glow out. Nothing is wrong. (In v0.5.0 and earlier the glow goes out the next time the editor starts rather than at once; v0.5.1 puts it out immediately.)
 
 ## Files show as hex names like `0x3c8a1d2b…`
 
