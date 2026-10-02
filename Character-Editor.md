@@ -10,7 +10,7 @@ The Characters window lists **Champions**, the **Characters** each champion WAD 
 
 The preview window is organised in sections:
 
-- **Renderer** — OpenGL or **Direct3D 11**. On D3D11 the character draws through the game's compiled shaders with the skin's own render state, which is the faithful look; the shading dropdown offers Basic, Riot Approx and the debug views like the map viewport.
+- **Renderer** — OpenGL or **Direct3D 11**. On D3D11 the character draws through the game's compiled shaders with the skin's own render state, glow (bloom) included, which is the faithful look; the shading dropdown offers Lit and the debug views like the map viewport. **Bake tangents** writes MikkTSpace tangents into the skin's `.skn`, so a normal-mapped skin has the tangents its shader reads, and reloads the skin; right-clicking a `.skn` in the asset tree ▸ **Bake Tangents (PBR)** does the same. The file is byte for byte what LTK Manager's bake writes (5,206 of the game's 5,627 skins checked; the other 421 are refused by both tools for a broken normal). A Riot mesh is written into the project; a project file is rewritten in place.
 - **Model / Character / Submeshes** — load or unload a skin, show bones and the grid, and see every submesh with the material it draws with. Edits to a material show on both renderers as you make them.
 - **State** — a champion's materials often do not draw what their values say: they are driven at runtime by whether the champion is dead, buffed or playing a particular animation. The state switch offers exactly the conditions the skin's own data defines, with a slider that walks the transition. **Alive** returns to the resting look.
 - **Animations** — every clip the skin's animation graph names, with play / pause and replay.
@@ -22,6 +22,8 @@ The preview window is organised in sections:
 ## Materials
 
 The material editor is the same one the map side uses — see [Materials](Materials) — with the runtime states above. A submesh with no material of its own inherits the skin's default material block — its diffuse, self-illumination, fresnel, reflection, gloss, emissive, brush alpha, cast-shadows and skin-scale settings are all listed and editable, and any of the 43 fields the schema declares can be added at the value the game already assumes. A submesh can also be given a material of its own, starting from the texture it already draws with so nothing changes appearance; from there its shader, samplers and parameters are ordinary edits.
+
+A skin's submesh lists get editors of their own: `initialSubmeshToHide` and the other "to hide" fields a checklist of the mesh's submeshes, and `submeshRenderOrder` an ordered list. Hiding a submesh updates the preview at once. A material that lives in a linked bin (the Nexus glass, for one) loads and draws, and is shown read-only as an external material.
 
 ## Turning an old character into a placeable prop
 

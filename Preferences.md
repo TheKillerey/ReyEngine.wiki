@@ -8,7 +8,7 @@ Preferences hold every setting that is not specific to one project — updates, 
 
 - **Projects folder** — where new projects are created.
 - **Audio conversion (WAV to WEM)** — the Wwise console and project used to convert replacement audio for the [Audio](Audio) editor.
-- **Viewport defaults** — the renderer and view options a new session starts with.
+- **Viewport defaults** — **Cull backfaces by default**: respect each material's culling flag when content loads. The renderer is chosen in the viewport's **View** menu instead (Direct3D 11 unless you switch to OpenGL there) and remembered between sessions.
 - **Updates** — what happens when a newer release is found at startup: **Ask me** (show the changelog, you decide), **Install automatically**, or **Manual** (only open the download page). An MSI install sets the initial choice from its options page; the choice made here wins over it. See [Getting Started](Getting-Started). The same section has **Keep hash tables and meta classes up to date** (on by default): at startup the editor checks for a newer Mimir hash-table release (or changed CommunityDragon lists) and a newer meta-class database, and re-resolves the open project when anything changed — one request each when nothing did. Turn it off and **Tools ▸ Hashes & Names ▸ Sync** is what it always was, on demand only.
 - **Auto-save** — write mesh transforms and material edits to the project automatically once editing goes quiet for a set number of seconds, instead of waiting for **File ▸ Save Project**. Off by default.
 

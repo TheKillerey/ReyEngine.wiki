@@ -29,7 +29,7 @@ Stuck on a word like *WAD*, *bin* or *override*? The [Glossary](Glossary) explai
 |---|---|
 | [Getting Started](Getting-Started) | Installing, updates, the setup wizard, game folder, file names (hashes) |
 | [Projects](Projects) | Creating projects, importing `.fantome` mods, folder layout, exporting, content layers, LTK Manager |
-| [Maps and Viewport](Maps-and-Viewport) | The 3D viewport, the two renderers, overlays, the gizmo, face editing, Cinematic Capture |
+| [Maps and Viewport](Maps-and-Viewport) | Opening maps, the 3D viewport and its toolbar, TFT board stages and map events, the gizmo, face editing, Cinematic Capture |
 | [Preferences](Preferences) | Themes, a background picture, updates, camera, keybinds, the Blender add-on |
 
 **Editors**
@@ -63,5 +63,7 @@ Stuck on a word like *WAD*, *bin* or *override*? The [Glossary](Glossary) explai
 Your installed game is treated as **read-only reference material**. ReyEngine never writes into the Riot game directory. Everything you change lives in your project folder, and the game only sees it when a mod loader injects your exported package.
 
 ## New in this release
+
+v0.5.0 made Direct3D 11 the default renderer and added map previews in the Content Browser, TFT board stages, map events, the game's fog, the critters and decorations every map places by itself, and forces, a Move handle and emission surfaces in the Particle Editor.
 
 After an update, the menu entries whose capability changed carry a subtle glow. **Help ▸ What's New…** lists every feature by release, marks the ones this install has not acknowledged, and its *Got it* puts the glow out. The full notes of every release are on the [Releases page](https://github.com/TheKillerey/ReyEngine/releases); the app shows the same notes when it offers an update.

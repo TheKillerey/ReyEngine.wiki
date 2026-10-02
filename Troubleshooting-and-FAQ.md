@@ -12,7 +12,7 @@ The `.msi` is not code-signed yet, so SmartScreen may show "Windows protected yo
 
 ## Some menu entries glow
 
-That is the new-feature marker: after an update, the entries whose capability changed carry a subtle glow. **Help ▸ What's New…** lists them; its *Got it* marks the release as seen and puts every glow out. Nothing is wrong.
+That is the new-feature marker: after an update, the entries whose capability changed carry a subtle glow. **Help ▸ What's New…** lists them; its *Got it* marks the release as seen and puts every glow out. Nothing is wrong. (In v0.5.0 and earlier the glow goes out the next time the editor starts rather than at once; the next release puts it out immediately.)
 
 ## Files show as hex names like `0x3c8a1d2b…`
 
@@ -24,11 +24,23 @@ Usually the game folder is not set (**Project ▸ Set Game Folder…**, or the s
 
 ## The D3D11 renderer draws nothing or looks flat
 
-Run **Tools ▸ Shaders ▸ Scan Riot Shaders** once. The D3D11 renderer draws with Riot's compiled shaders and needs the cache scanned first. If **Display ▸ Play shader + particle animation**, **Bloom**, **Sun shadows** or **Game depth rules** seem to do nothing, the viewport is on OpenGL — those four need the D3D11 renderer.
+Run **Tools ▸ Shaders ▸ Scan Riot Shaders** once. The D3D11 renderer draws with Riot's compiled shaders and needs the cache scanned first. If **View ▸ Play shader + particle animation**, **Bloom**, **Sun shadows** or **Game depth rules** are greyed out, the viewport is on OpenGL — those four need the D3D11 renderer. Direct3D 11 is the default since v0.5.0: untick **View ▸ Use OpenGL renderer (compatibility)**. If it is not ticked and the viewport still draws with OpenGL, Direct3D 11 did not start on this machine and the editor fell back to OpenGL for that session.
 
-## Basic and Riot Approx look the same
+## Basic and Lit look the same on OpenGL
 
-On most maps that is correct: Riot Approx adds rim, matcap, emissive and specular, each gated per material, and only a small fraction of shipped map materials enable any of them. Load a map with ocean-blend surfaces to see the difference. In D3D11 both modes draw Riot's own shader and are identical always.
+On most maps that is correct: Lit adds rim, matcap, emissive and specular, each gated per material, and only a small fraction of shipped map materials enable any of them. Load a map with ocean-blend surfaces to see the difference. Direct3D 11 has no Basic mode: it always draws Riot's own shaders.
+
+## The Hall of Legends, MSI trophies or esports banners are missing
+
+That content ships for single game events, and a normal game has none switched on, so the viewport hides it too. Tick the event under **Events** in the outliner's VISIBILITY LAYERS; the banners then show whether **Props** is on or not.
+
+## A TFT board shows things from different stages at once
+
+Pick a **Board stage** under VISIBILITY LAYERS: it shows the board as its own stage data leaves it at that point of the match, props included. **Start** is the map as it loads.
+
+## The Content Browser shows a map icon instead of a picture
+
+Map pictures are drawn in the background, one at a time and only for tiles on screen, so a long list fills in as you look at it. They need the Direct3D 11 renderer; on OpenGL only pictures drawn earlier appear. Right-click a tile ▸ **Refresh Thumbnail** redraws one.
 
 ## The game crashes with my map mod
 

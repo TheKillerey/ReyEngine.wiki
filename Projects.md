@@ -37,9 +37,9 @@ Editors in ReyEngine write **overrides**: modified copies stored in the project,
 
 ## Exporting
 
-- **Project ▸ Build Package** packs each project folder back into a `.wad.client` in `Build/` and validates it by reopening it. The pack step de-duplicates identical chunks, so a package never ships the same bytes twice.
+- **Project ▸ Build Package** packs each project folder back into a `.wad.client` in `Build/` and validates it by reopening it. A map file that carries vertex buffers no mesh uses (LTK Manager refuses those) is cleaned on the way, with a warning. The pack step de-duplicates identical chunks, so a package never ships the same bytes twice.
 - **Project ▸ Export .fantome…** wraps the build into a `.fantome` package with your mod metadata (name, author, version — set under **Project ▸ Project Settings…**) ready for cslol-manager or Fantome.
-- **Project ▸ Send to LTK Manager** creates or updates a workshop mod in LTK Manager in place: it writes source files to the folder the manager watches rather than touching the manager's library. A mod that was published before is recognised and updated, not duplicated.
+- **Project ▸ Send to LTK Manager** creates or updates a workshop mod in LTK Manager in place: it writes source files to the folder the manager watches rather than touching the manager's library. A mod that was published before is recognised and updated, not duplicated. With **Send game bin edits as declarations (LTK Manager 1.20+)** ticked in **Project ▸ Project Settings…** (off by default), it sends only what the project changed in each game bin instead of the whole bin, and LTK Manager applies those changes over the installed patch's own copy — so Riot's later changes to everything you did not touch survive a patch. Anything a declaration cannot express ships as the whole bin, and the log says why. Older LTK Manager versions and other loaders ignore declarations, which is why it is off by default.
 - **Project ▸ Open Build Folder** jumps to the output.
 
 By default the pack step ships only file types the game actually loads, so editor leftovers do not bloat the package.

@@ -28,6 +28,7 @@ Short explanations of the words used across ReyEngine and this wiki. Each entry 
 | **Copy To Project** | Copies a Riot file into your project so it can be edited. Editing always happens on the copy. |
 | **Build Package** | Packs the project back into `.wad.client` files in `Build/`. |
 | **Mod loader** | The program that injects your mod when the game starts: LTK Manager, cslol-manager and similar. |
+| **Declaration** | An edit to a game `.bin` sent to LTK Manager as just the changed properties, applied over the installed patch's own copy. See [Projects](Projects). |
 | **Content layer** | An optional part of a mod that players can switch off on their own in LTK Manager. Set up in **Project ▸ Project Settings…**. |
 | **Patch rebase** | Carrying your edits onto a new game patch by merging them into Riot's new files. See [Projects](Projects). |
 | **Hashes** | The game stores file and field names as numbers. Hash lists turn them back into readable names. See [Getting Started](Getting-Started). |
@@ -42,6 +43,9 @@ Short explanations of the words used across ReyEngine and this wiki. Each entry 
 | **Lightgrid** | Pre-computed light in 3D space that lights characters and props where they stand. |
 | **Bucket grid** | The grid the game uses to decide which parts of the map are on screen. It must be rebuilt after geometry changes. |
 | **Placement** | Anything positioned on a map: particles, sounds, props, lights, probes. |
+| **Board stage** | A TFT board's state at one point of a match (Start, Board ready, a level-up). See [Maps and Viewport](Maps-and-Viewport). |
+| **Event content** | Map content that ships for one game event only, such as the Hall of Legends, MSI trophies or esports banners. Hidden in a normal game. See [Maps and Viewport](Maps-and-Viewport). |
+| **Level prop** | A critter or decoration the map places by itself: snails, birds, poros, boats, banners. |
 | **Client-side prop** | A decoration the game client creates itself (a `MapAnimatedProp`). This is the form that appears in game when placed by a mod. See [Tutorial: Place a prop](Tutorial-Place-a-Prop). |
 | **Cubemap probe** | A point that captures reflections. It must point at a real cubemap texture, or the game crashes. |
 
@@ -49,8 +53,8 @@ Short explanations of the words used across ReyEngine and this wiki. Each entry 
 
 | Term | Meaning |
 |---|---|
-| **Direct3D 11 renderer** | The viewport mode that draws with Riot's own compiled shaders: the faithful look. See [Maps and Viewport](Maps-and-Viewport). |
-| **OpenGL renderer** | ReyEngine's own approximation of the game's shaders. |
+| **Direct3D 11 renderer** | The default viewport mode: it draws with Riot's own compiled shaders, the faithful look. See [Maps and Viewport](Maps-and-Viewport). |
+| **OpenGL renderer** | ReyEngine's own approximation of the game's shaders, kept for machines where Direct3D 11 does not start. |
 | **Shader** | The program that decides how a material looks. |
 | **Material** | A shader plus its textures and values, assigned to a mesh. See [Materials](Materials). |
 | **Texcoord7** | A mesh's second set of texture coordinates, used for lightmaps. |
