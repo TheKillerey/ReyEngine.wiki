@@ -48,3 +48,13 @@ A forced map skin survives the next game patch. Riot adds and removes map skin s
 - **Start Blender Link…** / **Install Blender add-on…** — see [Blender Link](Blender-Link).
 - **Character Editor…** — see [Character Editor](Character-Editor).
 - **Workshop…** — see [Workshop and Add Mesh](Workshop-and-Add-Mesh).
+
+## Command-line tools for champion simulations
+
+Two command-line options of `ReyEngine.App.exe` build and check the champion simulations that the [Character Editor](Character-Editor) plays. Most users never need them.
+
+- `ReyEngine.App.exe --simgen <Champion|all> [--out <dir>] [--game <Game folder>]` generates the simulation data for one champion, or for all of them, from the game files. It opens no window and touches no project or settings. It writes one JSON file per champion and a `_summary.json`. The default output folder is `champion_sims/<game version>` under ReyEngine's data folder. It prints a summary and exits with 0 when it worked, or 2 for a usage problem or a missing League install.
+- `ReyEngine.App.exe --simcheck <Champion[,Champion...]|all|from:<Champion>|first:<N>> [--out <dir>] [--speed 0.25|0.5|1|1.5|2] [--force] [--game <Game folder>] [--placement minimized|offscreen|corner]` runs the Character window itself on each champion, plays every ability and grades the result. It is a slow check that opens the real window, which is minimized by default. The default output folder is `simcheck` under ReyEngine's data folder.
+
+A passing check does not mean an ability is complete. The result says what the data and the frames showed, and some abilities are known to be only partly simulated.
+

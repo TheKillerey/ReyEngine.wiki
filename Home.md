@@ -39,10 +39,10 @@ Stuck on a word like *WAD*, *bin* or *override*? The [Glossary](Glossary) explai
 | [Materials](Materials) | The material editor, the Materials window, bulk edits, the second UV set |
 | [Workshop and Add Mesh](Workshop-and-Add-Mesh) | Reusing Riot's materials, particles and meshes, your own shelf, importing geometry, props |
 | [Particles](Particles) | The Particle Editor for VFX systems |
-| [Character Editor](Character-Editor) | Champions on Riot's own shaders: materials, animations, spells, the arena |
+| [Character Editor](Character-Editor) | Champions on Riot's own shaders: skin picker, Map11 stage, ability simulation, materials, animations, effects |
 | [Audio](Audio) | Editing `.bnk` / `.wpk` audio banks |
 | [HUD Editor](HUD-Editor) | Viewing and inspecting the in-game HUD layout |
-| [Lighting and Baking](Lighting-and-Baking) | Sun, point lights, lightmap and lightgrid baking, Light.dat |
+| [Lighting and Baking](Lighting-and-Baking) | Sun, point lights and strength, spotlights, lightmap and lightgrid baking, Light.dat |
 
 **Advanced**
 
